@@ -1,0 +1,28 @@
+from enum import StrEnum
+
+
+class RiskReason(StrEnum):
+    WITHIN_LIMITS = "within_limits"
+    RISK_REDUCING_ACTION = "risk_reducing_action"
+    REQUEST_REDUCED = "request_reduced"
+    STOP_REQUIRED = "stop_required"
+    INVALID_LONG_STOP = "invalid_long_stop"
+    SHORTS_UNSUPPORTED = "shorts_unsupported"
+    STALE_ACCOUNT_STATE = "stale_account_state"
+    FUTURE_INTENT = "future_intent"
+    THESIS_RISK_LIMIT = "thesis_risk_limit"
+    POSITION_NOTIONAL_LIMIT = "position_notional_limit"
+    SYMBOL_EXPOSURE_LIMIT = "symbol_exposure_limit"
+    TOTAL_EXPOSURE_LIMIT = "total_exposure_limit"
+    CLUSTER_EXPOSURE_LIMIT = "cluster_exposure_limit"
+    CASH_RESERVE_LIMIT = "cash_reserve_limit"
+    MAX_OPEN_POSITIONS = "max_open_positions"
+    DAILY_LOSS_LIMIT = "daily_loss_limit"
+    DRAWDOWN_REDUCED = "drawdown_reduced"
+    DRAWDOWN_HALTED = "drawdown_halted"
+    POSITION_NOT_FOUND = "position_not_found"
+    UNPROVEN_RISK_REDUCTION = "unproven_risk_reduction"
+    NO_ADDITIONAL_CAPACITY = "no_additional_capacity"
+    EXISTING_INTENT = "existing_intent"
+    EXECUTION_FAILED = "execution_failed"
+    STALE_PORTFOLIO_DURING_RESERVATION = "stale_portfolio_during_reservation"

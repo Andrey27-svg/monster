@@ -1,0 +1,2 @@
+"""Monster market observer."""
+
