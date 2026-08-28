@@ -1,0 +1,586 @@
+{
+  "artifact_version": "baseline-parity-artifact-v1",
+  "manifest": {
+    "baseline_config_fingerprint": "4b054f73a7e3b58d47e2002ae0e4600f43ece9ee6b2960ed2bf455faf4f81d08",
+    "baseline_strategy_id": "baseline-v1",
+    "coverage_gaps": [
+      "Risk rejection is contract-tested outside the approved end-to-end fixture."
+    ],
+    "execution_assumptions_fingerprint": "e4b5ed49ecd66f2e35f24c4870a65f39851961d220028820c1dc82fb9f5a7b87",
+    "feature_fingerprint": "f5b886661dc086bcb0c8e236442bf8b70b847e0b8504c0d9cd4c389c37cbafce",
+    "final_financial_summary_fingerprint": "754a2ddf7d83edf85fcf71210f77d3c4f4a8f801fcfbe968d432349ee69b29ed",
+    "fixture_fingerprint": "8a04bfc04c5a9446c86296abd59b44e3db16633a2adc9da84617b4efe3d3e5e6",
+    "harness_version": "baseline-parity-v1",
+    "replay_config_fingerprint": "c8bcee64633e37e456d79b5d8a4ede88868f131d20ffed81203ecb7e6e715e16",
+    "risk_config_fingerprint": "2a65fbfd121d48d4c8476b119ab897ee379e1ce97ac7e5f09c21857b1e031ca7",
+    "scanner_fingerprint": "674ae8963e2f3100b29f4a8e5d1d11c2f85596a632abacc7d5cd780130386b3e",
+    "semantic_trace_fingerprint": "72094991eb4054ea5a0e4d9b65c2a7cf212909b88e0d94d74b86e2ff906b73db",
+    "summary": {
+      "completed_trades": 1,
+      "decisions": 6,
+      "entries": 1,
+      "executions": 3,
+      "fees_rub": "0.20325862256555325136528",
+      "final_cash_rub": "1003.05536394298769811391472",
+      "final_equity_rub": "1003.05536394298769811391472",
+      "full_exits": 1,
+      "gross_pnl_rub": "3.2586225655532584322400",
+      "net_pnl_rub": "3.05536394298770518087472",
+      "partial_exits": 1,
+      "risk_approvals": 3,
+      "risk_reductions": 0,
+      "risk_rejections": 0,
+      "turnover_rub": "203.2586225655532442983200"
+    }
+  },
+  "trace": {
+    "decision_contract": [
+      {
+        "action": "NO_ACTION",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "0",
+        "decision_version": "baseline-v1",
+        "invalidation": null,
+        "max_holding_seconds": null,
+        "quantity_fraction": null,
+        "reasons": [
+          "scanner_below_entry_state"
+        ],
+        "scenario": "flat_no_valid_signal",
+        "stop": null,
+        "symbol": "SOL/USDT",
+        "target": null
+      },
+      {
+        "action": "OPEN_LONG",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "1",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": null,
+        "reasons": [
+          "entry_structure_acceptable",
+          "momentum_confirmed",
+          "open_baseline_long",
+          "rsi_acceptable",
+          "scanner_candidate",
+          "trend_confirmed",
+          "valid_market_stop",
+          "volatility_acceptable",
+          "volume_confirmed"
+        ],
+        "scenario": "valid_entry",
+        "stop": "96.0",
+        "symbol": "SOL/USDT",
+        "target": "108.0"
+      },
+      {
+        "action": "NO_ACTION",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "0",
+        "decision_version": "baseline-v1",
+        "invalidation": null,
+        "max_holding_seconds": null,
+        "quantity_fraction": null,
+        "reasons": [
+          "scanner_unavailable"
+        ],
+        "scenario": "invalid_scanner_state",
+        "stop": null,
+        "symbol": "SOL/USDT",
+        "target": null
+      },
+      {
+        "action": "CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "1",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "1",
+        "reasons": [
+          "stop_hit"
+        ],
+        "scenario": "stop",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      },
+      {
+        "action": "PARTIAL_CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "0.8",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "0.5",
+        "reasons": [
+          "partial_profit_target"
+        ],
+        "scenario": "partial_1r",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      },
+      {
+        "action": "CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "1",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "1",
+        "reasons": [
+          "take_profit_hit"
+        ],
+        "scenario": "full_2r",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      },
+      {
+        "action": "CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "1",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "1",
+        "reasons": [
+          "max_holding_period"
+        ],
+        "scenario": "max_holding",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      },
+      {
+        "action": "CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "0.9",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "1",
+        "reasons": [
+          "opposite_market_structure"
+        ],
+        "scenario": "opposite_structure",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      },
+      {
+        "action": "CLOSE",
+        "as_of": "2026-07-01T09:00:00+00:00",
+        "confidence": "1",
+        "decision_version": "baseline-v1",
+        "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+        "max_holding_seconds": 3600,
+        "quantity_fraction": "1",
+        "reasons": [
+          "evaluation_period_end"
+        ],
+        "scenario": "evaluation_end",
+        "stop": "96",
+        "symbol": "SOL/USDT",
+        "target": "108"
+      }
+    ],
+    "replay_events": [
+      {
+        "as_of": "2026-07-01T12:01:00+00:00",
+        "cash_after": "899.9",
+        "decision": {
+          "action": "OPEN_LONG",
+          "as_of": "2026-07-01T12:01:00+00:00",
+          "confidence": "0.8333333333333333333333333333",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": null,
+          "reasons": [
+            "entry_structure_poor",
+            "momentum_confirmed",
+            "open_baseline_long",
+            "rsi_acceptable",
+            "scanner_candidate",
+            "trend_confirmed",
+            "valid_market_stop",
+            "volatility_acceptable",
+            "volume_confirmed"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "999.800099900099893040",
+        "event_order": 1,
+        "execution": {
+          "balance_after": "899.9",
+          "balance_before": "1000",
+          "execution_data_source": "HISTORICAL_APPROX_EXECUTION",
+          "execution_price_usdt": "101.1010",
+          "execution_snapshot_timestamp": "2026-07-01T12:00:59.999000+00:00",
+          "fee_rub": "0.1",
+          "fill_status": "FILLED",
+          "market_price_usdt": "101",
+          "quantity": "0.012363873750012363",
+          "realized_gross_pnl_rub": "0",
+          "realized_net_pnl_rub": "-0.1",
+          "requested_fraction": null,
+          "rub_per_usdt": "80",
+          "side": "OPEN_LONG",
+          "slippage_cost_rub": "0.0499500499500499465200",
+          "spread": "0.1010",
+          "spread_cost_rub": "0.0499500499500499465200"
+        },
+        "execution_status": "EXECUTED",
+        "exit_reason": null,
+        "position_after": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "position_before": null,
+        "risk": {
+          "account_equity": "1000",
+          "allowed_loss_rub": "5.000",
+          "approved_notional_rub": "100",
+          "approved_risk_rub": "2.478217821782169108910891089",
+          "calculated_position_size": "0.01237623762376237623762376238",
+          "policy_state": "NORMAL",
+          "policy_version": "risk-v1",
+          "reasons": [
+            "within_limits"
+          ],
+          "requested_notional_rub": "100",
+          "reservation_status": "EXECUTED",
+          "status": "APPROVED",
+          "violated_limits": []
+        },
+        "source_candle_close_time": "2026-07-01T12:00:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      },
+      {
+        "as_of": "2026-07-01T12:02:00+00:00",
+        "cash_after": "899.9",
+        "decision": {
+          "action": "HOLD",
+          "as_of": "2026-07-01T12:02:00+00:00",
+          "confidence": "0.5",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": null,
+          "reasons": [
+            "thesis_continues"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "1000.789209800100882080",
+        "event_order": 2,
+        "execution": null,
+        "execution_status": "NOT_EXECUTABLE",
+        "exit_reason": null,
+        "position_after": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "position_before": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "risk": null,
+        "source_candle_close_time": "2026-07-01T12:01:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      },
+      {
+        "as_of": "2026-07-01T12:03:00+00:00",
+        "cash_after": "899.9",
+        "decision": {
+          "action": "HOLD",
+          "as_of": "2026-07-01T12:03:00+00:00",
+          "confidence": "0.5",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": null,
+          "reasons": [
+            "thesis_continues"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "1001.778319700101871120",
+        "event_order": 3,
+        "execution": null,
+        "execution_status": "NOT_EXECUTABLE",
+        "exit_reason": null,
+        "position_after": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "position_before": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "risk": null,
+        "source_candle_close_time": "2026-07-01T12:02:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      },
+      {
+        "as_of": "2026-07-01T12:04:00+00:00",
+        "cash_after": "951.23089880416612311958592",
+        "decision": {
+          "action": "PARTIAL_CLOSE",
+          "as_of": "2026-07-01T12:04:00+00:00",
+          "confidence": "0.8",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": "0.5",
+          "reasons": [
+            "partial_profit_target"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "1002.66461360421755735958592",
+        "event_order": 4,
+        "execution": {
+          "balance_after": "951.23089880416612311958592",
+          "balance_before": "899.9",
+          "execution_data_source": "HISTORICAL_APPROX_EXECUTION",
+          "execution_price_usdt": "103.8960",
+          "execution_snapshot_timestamp": "2026-07-01T12:03:59.999000+00:00",
+          "fee_rub": "0.05138228108525137449408",
+          "fill_status": "FILLED",
+          "market_price_usdt": "104",
+          "quantity": "0.006181936875006181",
+          "realized_gross_pnl_rub": "1.3822810852513820716000",
+          "realized_net_pnl_rub": "1.33089880416613069710592",
+          "requested_fraction": "0.5",
+          "rub_per_usdt": "80",
+          "side": "PARTIAL_CLOSE",
+          "slippage_cost_rub": "0.0257168574000257129600",
+          "spread": "0.1040",
+          "spread_cost_rub": "0.0257168574000257129600"
+        },
+        "execution_status": "EXECUTED",
+        "exit_reason": "partial_profit_target",
+        "position_after": {
+          "closed_at": null,
+          "current_notional": "50.0000000000000005105600",
+          "entry_price": "101.1010",
+          "fees_paid": "0.15138228108525137449408",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.006181936875006182",
+          "realized_pnl": "1.3822810852513820716000",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "position_before": {
+          "closed_at": null,
+          "current_notional": "99.9999999999999929330400",
+          "entry_price": "101.1010",
+          "fees_paid": "0.1",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.012363873750012363",
+          "realized_pnl": "0",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "risk": {
+          "account_equity": "1002.767429600102860160",
+          "allowed_loss_rub": "0",
+          "approved_notional_rub": "102.867429600102860160",
+          "approved_risk_rub": "0",
+          "calculated_position_size": "0.01236387375001236300000000000",
+          "policy_state": "NORMAL",
+          "policy_version": "risk-v1",
+          "reasons": [
+            "risk_reducing_action"
+          ],
+          "requested_notional_rub": "102.867429600102860160",
+          "reservation_status": "HYPOTHETICAL",
+          "status": "APPROVED",
+          "violated_limits": []
+        },
+        "source_candle_close_time": "2026-07-01T12:03:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      },
+      {
+        "as_of": "2026-07-01T12:05:00+00:00",
+        "cash_after": "951.23089880416612311958592",
+        "decision": {
+          "action": "HOLD",
+          "as_of": "2026-07-01T12:05:00+00:00",
+          "confidence": "0.5",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": null,
+          "reasons": [
+            "thesis_continues"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "1003.15916855421805191958592",
+        "event_order": 5,
+        "execution": null,
+        "execution_status": "NOT_EXECUTABLE",
+        "exit_reason": null,
+        "position_after": {
+          "closed_at": null,
+          "current_notional": "50.0000000000000005105600",
+          "entry_price": "101.1010",
+          "fees_paid": "0.15138228108525137449408",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.006181936875006182",
+          "realized_pnl": "1.3822810852513820716000",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "position_before": {
+          "closed_at": null,
+          "current_notional": "50.0000000000000005105600",
+          "entry_price": "101.1010",
+          "fees_paid": "0.15138228108525137449408",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.006181936875006182",
+          "realized_pnl": "1.3822810852513820716000",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "risk": null,
+        "source_candle_close_time": "2026-07-01T12:04:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      },
+      {
+        "as_of": "2026-07-01T12:06:00+00:00",
+        "cash_after": "1003.05536394298769811391472",
+        "decision": {
+          "action": "CLOSE",
+          "as_of": "2026-07-01T12:06:00+00:00",
+          "confidence": "1",
+          "decision_version": "baseline-v1",
+          "invalidation": "close_at_or_below_stop_or_on_opposite_market_structure",
+          "max_holding_seconds": 3600,
+          "quantity_fraction": "1",
+          "reasons": [
+            "evaluation_period_end"
+          ],
+          "stop": "98.8000000000000092",
+          "symbol": "SOL/USDT",
+          "target": "105.3999999999999816"
+        },
+        "equity_after": "1003.05536394298769811391472",
+        "event_order": 6,
+        "execution": {
+          "balance_after": "1003.05536394298769811391472",
+          "balance_before": "951.23089880416612311958592",
+          "execution_data_source": "HISTORICAL_APPROX_EXECUTION",
+          "execution_price_usdt": "104.8950",
+          "execution_snapshot_timestamp": "2026-07-01T12:05:59.999000+00:00",
+          "fee_rub": "0.0518763414803018768712",
+          "fill_status": "FILLED",
+          "market_price_usdt": "105",
+          "quantity": "0.006181936875006182",
+          "realized_gross_pnl_rub": "1.8763414803018763606400",
+          "realized_net_pnl_rub": "1.8244651388215744837688",
+          "requested_fraction": "1",
+          "rub_per_usdt": "80",
+          "side": "CLOSE",
+          "slippage_cost_rub": "0.0259641348750259644000",
+          "spread": "0.1050",
+          "spread_cost_rub": "0.0259641348750259644000"
+        },
+        "execution_status": "EXECUTED",
+        "exit_reason": "evaluation_period_end",
+        "position_after": null,
+        "position_before": {
+          "closed_at": null,
+          "current_notional": "50.0000000000000005105600",
+          "entry_price": "101.1010",
+          "fees_paid": "0.15138228108525137449408",
+          "initial_notional": "100",
+          "opened_at": "2026-07-01T12:01:00+00:00",
+          "quantity": "0.006181936875006182",
+          "realized_pnl": "1.3822810852513820716000",
+          "status": "open",
+          "symbol": "SOL/USDT"
+        },
+        "risk": {
+          "account_equity": "1003.15916855421805191958592",
+          "allowed_loss_rub": "0",
+          "approved_notional_rub": "51.928269750051928800",
+          "approved_risk_rub": "0",
+          "calculated_position_size": "0.006181936875006182000000000000",
+          "policy_state": "NORMAL",
+          "policy_version": "risk-v1",
+          "reasons": [
+            "risk_reducing_action"
+          ],
+          "requested_notional_rub": "51.928269750051928800",
+          "reservation_status": "HYPOTHETICAL",
+          "status": "APPROVED",
+          "violated_limits": []
+        },
+        "source_candle_close_time": "2026-07-01T12:05:59.999000+00:00",
+        "symbol": "SOL/USDT"
+      }
+    ],
+    "version": "baseline-semantic-trace-v1"
+  }
+}
